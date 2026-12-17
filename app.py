@@ -44,7 +44,7 @@ MODEL_ID = os.environ.get('CONTENT_SCAN_MODEL', 'nudenet')
 # Source offer (AGPL-3.0 section 13), served from GET /source.
 SOURCE_URL = os.environ.get(
     'CONTENT_SCAN_SOURCE_URL',
-    'https://github.com/fazakis/orizo_content_scan_source',
+    'https://github.com/orizo-app/orizo_content_scan_source',
 )
 
 
